@@ -54,6 +54,7 @@ Currently on exchange at **Università Bocconi** studying economics (Sep–Dec 2
 
   | Event | Result | Description |
   |-----------|--------|-------------|
+  | [**LauzHack 2026: Breakpoint**](https://github.com/LevRoz630/lauzhack-2026) | Logitech track · solo | Webcam and keypad system that holds coding agents' risky requests until you are free to answer them |
   | [**ETHRome 2026 — Hydra**](https://github.com/LevRoz630/agent-memory-mesh) | 🏆 Winner, Arkiv track · solo | Self-healing AI agent fleet that finishes a failed peer's work with no central coordinator |
   | [**START Hack St. Gallen 2026**](https://github.com/LevRoz630/starthack-2026) | Team build | Real-time AI briefing assistant for private bankers during market moves |
   | [**Imperial Algothon 2026**](https://github.com/LevRoz630/imperial-algothon-2026) | 🏆 Highest Trade Volume Award | Market-making and scalping bot (Avellaneda–Stoikov-inspired) |
